@@ -42,14 +42,14 @@ body {
 }
 
 .gift-character {
-  width: min(74vw, 290px);
+  width: min(76vw, 300px);
   height: auto;
   display: block;
-  margin-bottom: -26px;
+  margin-bottom: -58px;
   pointer-events: none;
   user-select: none;
-  -webkit-mask-image: radial-gradient(ellipse 74% 78% at 50% 44%, black 56%, transparent 96%);
-  mask-image: radial-gradient(ellipse 74% 78% at 50% 44%, black 56%, transparent 96%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 82% at 50% 42%, black 60%, transparent 98%);
+  mask-image: radial-gradient(ellipse 80% 82% at 50% 42%, black 60%, transparent 98%);
 }
 
 .gift-box {
