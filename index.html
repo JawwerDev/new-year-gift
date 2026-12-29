@@ -29,10 +29,14 @@
     <canvas id="asciiCanvas"></canvas>
 
     <div class="greeting-card">
-      <h1>С Новым годом!</h1>
+      <h1 id="greetingTitle">С Новым годом!</h1>
       <p>Пусть в новом году будет больше поводов для радости, смелых идей, тёплых встреч и больших достижений!</p>
     </div>
+
+    <button id="soundBtn" class="sound-btn" type="button" aria-label="Включить или выключить звук">🔊</button>
   </div>
+
+  <audio id="bgMusic" src="music.mp3" loop preload="auto"></audio>
 
   <script src="winter.js"></script>
   <script src="app.js"></script>

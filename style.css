@@ -42,11 +42,31 @@ body {
   text-align: center;
   touch-action: manipulation;
   transition: transform 0.25s ease;
+  animation: giftWiggle 2.8s ease-in-out infinite;
 }
 
 .gift-box:hover,
 .gift-box:active {
+  animation: none;
   transform: scale(1.06);
+}
+
+@keyframes giftWiggle {
+  0%, 60%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  68% {
+    transform: translateY(-6px) rotate(-2.5deg);
+  }
+  76% {
+    transform: translateY(0) rotate(2.5deg);
+  }
+  84% {
+    transform: translateY(-3px) rotate(-1.5deg);
+  }
+  92% {
+    transform: translateY(0) rotate(0deg);
+  }
 }
 
 .ascii-gift {
@@ -107,6 +127,25 @@ body {
   font-size: clamp(11.5px, 3.1vw, 14px);
   line-height: 1.38;
   color: #f1f5f9;
+}
+
+.sound-btn {
+  position: absolute;
+  right: 16px;
+  bottom: max(16px, env(safe-area-inset-bottom));
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: rgba(8, 12, 24, 0.6);
+  color: #f1f5f9;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 3;
+  touch-action: manipulation;
 }
 
 .hint {
