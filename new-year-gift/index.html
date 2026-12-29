@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Новогодний подарок</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="giftScreen" class="screen">
+    <button id="giftBtn" class="gift-box" type="button">
+      <pre class="ascii-gift">
+       ( ** )
+    ============
+    #   <span class="ribbon">@@@@</span>   #
+    # <span class="ribbon">@@@@@@@@</span> #
+    #   <span class="ribbon">@@@@</span>   #
+    ############
+      </pre>
+      <p class="hint">Нажми на подарок</p>
+    </button>
+  </div>
+
+  <div id="sceneScreen" class="screen hidden">
+    <canvas id="asciiCanvas"></canvas>
+
+    <div class="greeting-card">
+      <h1>С Новым годом!</h1>
+      <p>Пусть в новом году будет больше поводов для радости, смелых идей, тёплых встреч и больших достижений!</p>
+    </div>
+  </div>
+
+  <script src="winter.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
